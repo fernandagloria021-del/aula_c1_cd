@@ -1,1 +1,0 @@
-Olá! este é meu primeiro arquivo do projeto CI/CD.
